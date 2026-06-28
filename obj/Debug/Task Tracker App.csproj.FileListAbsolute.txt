@@ -1,0 +1,20 @@
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task Tracker App.csproj.AssemblyReference.cache
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task Tracker App.csproj.SuggestedBindingRedirects.cache
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task_Tracker_App.AddTaskForm.resources
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task_Tracker_App.FormMain.resources
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task_Tracker_App.Properties.Resources.resources
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task Tracker App.csproj.GenerateResource.cache
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task Tracker App.csproj.CoreCompileInputs.cache
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\bin\Debug\Task Tracker App.exe.config
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\bin\Debug\Task Tracker App.exe
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\bin\Debug\Task Tracker App.pdb
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\bin\Debug\taskItem.dll
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\bin\Debug\DataAccess.dll
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\bin\Debug\taskItem.pdb
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\bin\Debug\DataAccess.pdb
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task Tracker App.csproj.CopyComplete
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task Tracker App.exe
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task Tracker App.pdb
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task_Tracker_App.UCLogin.resources
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task_Tracker_App.UCMain.resources
+C:\Users\idris\source\repos\.NET exercice\Task Tracker App\obj\Debug\Task_Tracker_App.AdduserForm.resources
